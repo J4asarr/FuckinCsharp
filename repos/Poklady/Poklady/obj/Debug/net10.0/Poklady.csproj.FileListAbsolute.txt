@@ -1,0 +1,14 @@
+C:\Users\adam.kolda\OneDrive - SŠINFIS\PRG\tretnik\Poklady\Poklady\bin\Debug\net10.0\Poklady.exe
+C:\Users\adam.kolda\OneDrive - SŠINFIS\PRG\tretnik\Poklady\Poklady\bin\Debug\net10.0\Poklady.deps.json
+C:\Users\adam.kolda\OneDrive - SŠINFIS\PRG\tretnik\Poklady\Poklady\bin\Debug\net10.0\Poklady.runtimeconfig.json
+C:\Users\adam.kolda\OneDrive - SŠINFIS\PRG\tretnik\Poklady\Poklady\bin\Debug\net10.0\Poklady.dll
+C:\Users\adam.kolda\OneDrive - SŠINFIS\PRG\tretnik\Poklady\Poklady\bin\Debug\net10.0\Poklady.pdb
+C:\Users\adam.kolda\OneDrive - SŠINFIS\PRG\tretnik\Poklady\Poklady\obj\Debug\net10.0\Poklady.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adam.kolda\OneDrive - SŠINFIS\PRG\tretnik\Poklady\Poklady\obj\Debug\net10.0\Poklady.AssemblyInfoInputs.cache
+C:\Users\adam.kolda\OneDrive - SŠINFIS\PRG\tretnik\Poklady\Poklady\obj\Debug\net10.0\Poklady.AssemblyInfo.cs
+C:\Users\adam.kolda\OneDrive - SŠINFIS\PRG\tretnik\Poklady\Poklady\obj\Debug\net10.0\Poklady.csproj.CoreCompileInputs.cache
+C:\Users\adam.kolda\OneDrive - SŠINFIS\PRG\tretnik\Poklady\Poklady\obj\Debug\net10.0\Poklady.dll
+C:\Users\adam.kolda\OneDrive - SŠINFIS\PRG\tretnik\Poklady\Poklady\obj\Debug\net10.0\refint\Poklady.dll
+C:\Users\adam.kolda\OneDrive - SŠINFIS\PRG\tretnik\Poklady\Poklady\obj\Debug\net10.0\Poklady.pdb
+C:\Users\adam.kolda\OneDrive - SŠINFIS\PRG\tretnik\Poklady\Poklady\obj\Debug\net10.0\Poklady.genruntimeconfig.cache
+C:\Users\adam.kolda\OneDrive - SŠINFIS\PRG\tretnik\Poklady\Poklady\obj\Debug\net10.0\ref\Poklady.dll
