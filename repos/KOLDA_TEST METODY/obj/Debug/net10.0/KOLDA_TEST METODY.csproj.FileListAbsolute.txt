@@ -1,0 +1,15 @@
+C:\Users\adam.kolda\source\repos\KOLDA_TEST METODY\obj\Debug\net10.0\KOLDA_TEST METODY.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adam.kolda\source\repos\KOLDA_TEST METODY\obj\Debug\net10.0\KOLDA_TEST METODY.AssemblyInfoInputs.cache
+C:\Users\adam.kolda\source\repos\KOLDA_TEST METODY\obj\Debug\net10.0\KOLDA_TEST METODY.AssemblyInfo.cs
+C:\Users\adam.kolda\source\repos\KOLDA_TEST METODY\obj\Debug\net10.0\KOLDA_TEST METODY.csproj.CoreCompileInputs.cache
+C:\Users\adam.kolda\source\repos\KOLDA_TEST METODY\obj\Debug\net10.0\KOLDA_TEST METODY.sourcelink.json
+C:\Users\adam.kolda\source\repos\KOLDA_TEST METODY\bin\Debug\net10.0\KOLDA_TEST METODY.exe
+C:\Users\adam.kolda\source\repos\KOLDA_TEST METODY\bin\Debug\net10.0\KOLDA_TEST METODY.deps.json
+C:\Users\adam.kolda\source\repos\KOLDA_TEST METODY\bin\Debug\net10.0\KOLDA_TEST METODY.runtimeconfig.json
+C:\Users\adam.kolda\source\repos\KOLDA_TEST METODY\bin\Debug\net10.0\KOLDA_TEST METODY.dll
+C:\Users\adam.kolda\source\repos\KOLDA_TEST METODY\bin\Debug\net10.0\KOLDA_TEST METODY.pdb
+C:\Users\adam.kolda\source\repos\KOLDA_TEST METODY\obj\Debug\net10.0\KOLDA_TEST METODY.dll
+C:\Users\adam.kolda\source\repos\KOLDA_TEST METODY\obj\Debug\net10.0\refint\KOLDA_TEST METODY.dll
+C:\Users\adam.kolda\source\repos\KOLDA_TEST METODY\obj\Debug\net10.0\KOLDA_TEST METODY.pdb
+C:\Users\adam.kolda\source\repos\KOLDA_TEST METODY\obj\Debug\net10.0\KOLDA_TEST METODY.genruntimeconfig.cache
+C:\Users\adam.kolda\source\repos\KOLDA_TEST METODY\obj\Debug\net10.0\ref\KOLDA_TEST METODY.dll

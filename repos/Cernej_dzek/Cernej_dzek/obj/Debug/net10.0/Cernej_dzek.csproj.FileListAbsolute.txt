@@ -1,0 +1,15 @@
+C:\Users\adam.kolda\source\repos\Cernej_dzek\Cernej_dzek\bin\Debug\net10.0\Cernej_dzek.exe
+C:\Users\adam.kolda\source\repos\Cernej_dzek\Cernej_dzek\bin\Debug\net10.0\Cernej_dzek.deps.json
+C:\Users\adam.kolda\source\repos\Cernej_dzek\Cernej_dzek\bin\Debug\net10.0\Cernej_dzek.runtimeconfig.json
+C:\Users\adam.kolda\source\repos\Cernej_dzek\Cernej_dzek\bin\Debug\net10.0\Cernej_dzek.dll
+C:\Users\adam.kolda\source\repos\Cernej_dzek\Cernej_dzek\bin\Debug\net10.0\Cernej_dzek.pdb
+C:\Users\adam.kolda\source\repos\Cernej_dzek\Cernej_dzek\obj\Debug\net10.0\Cernej_dzek.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adam.kolda\source\repos\Cernej_dzek\Cernej_dzek\obj\Debug\net10.0\Cernej_dzek.AssemblyInfoInputs.cache
+C:\Users\adam.kolda\source\repos\Cernej_dzek\Cernej_dzek\obj\Debug\net10.0\Cernej_dzek.AssemblyInfo.cs
+C:\Users\adam.kolda\source\repos\Cernej_dzek\Cernej_dzek\obj\Debug\net10.0\Cernej_dzek.csproj.CoreCompileInputs.cache
+C:\Users\adam.kolda\source\repos\Cernej_dzek\Cernej_dzek\obj\Debug\net10.0\Cernej_dzek.sourcelink.json
+C:\Users\adam.kolda\source\repos\Cernej_dzek\Cernej_dzek\obj\Debug\net10.0\Cernej_dzek.dll
+C:\Users\adam.kolda\source\repos\Cernej_dzek\Cernej_dzek\obj\Debug\net10.0\refint\Cernej_dzek.dll
+C:\Users\adam.kolda\source\repos\Cernej_dzek\Cernej_dzek\obj\Debug\net10.0\Cernej_dzek.pdb
+C:\Users\adam.kolda\source\repos\Cernej_dzek\Cernej_dzek\obj\Debug\net10.0\Cernej_dzek.genruntimeconfig.cache
+C:\Users\adam.kolda\source\repos\Cernej_dzek\Cernej_dzek\obj\Debug\net10.0\ref\Cernej_dzek.dll

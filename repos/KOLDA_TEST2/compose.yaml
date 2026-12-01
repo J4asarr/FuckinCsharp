@@ -1,0 +1,7 @@
+﻿services:
+  kolda_test2:
+    image: kolda_test2
+    build:
+      context: .
+      dockerfile: Dockerfile
+
