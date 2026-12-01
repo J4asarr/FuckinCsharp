@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("consolovaAplikace")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fa96f340ffc49b1e62fde290bddc7779ad230b94")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+63578101ef2994c900f41b62bcb63f0b5f45f803")]
 [assembly: System.Reflection.AssemblyProductAttribute("consolovaAplikace")]
 [assembly: System.Reflection.AssemblyTitleAttribute("consolovaAplikace")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
