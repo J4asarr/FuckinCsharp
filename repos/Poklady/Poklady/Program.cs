@@ -30,6 +30,7 @@ class Program
             // Konec hry
             hra.VykresliPlan();
             Console.WriteLine("\nNo vidis ze nejsi tak zbytečnej jak vypadaš");
+            
         }
         else
         {

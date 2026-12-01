@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Poklady")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1f42c9ada8041fe83153fa9a2444b11909f33374")]
 [assembly: System.Reflection.AssemblyProductAttribute("Poklady")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Poklady")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
